@@ -1,0 +1,21 @@
+totals_pages/
+learning_areas/
+cover_pages/
+aggregator_reports/
+Complete_reports/
+
+deep_spin_og_gen_reports.py
+
+school_logo.png
+
+grade_links.json
+
+conversion_log.txt
+
+# development modular individual files
+totals_only.py
+Learning_areas_only.py
+aggregator.py
+cover_page_only.py
+convert_word_to_pdf.py
+pg_main.py
